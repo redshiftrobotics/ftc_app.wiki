@@ -17,6 +17,7 @@ git branch -D tmp/update-ftc-sdk
 git push -u origin update-sdk
 
 # Now you can submit a PR!
+# Once your PR lands, make sure to create a Github release!
 ```
 
 One your PR is merged, update each team repo with the `update.sh` script.
