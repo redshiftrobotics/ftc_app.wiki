@@ -11,6 +11,7 @@ git fetch ftc_app
 git checkout --orphan tmp/update-ftc-sdk ftc_app/master
 git commit -am "chore: clone from FTC SDK" -m "$(git log -1 ftc_app/master)"
 git checkout -b update-sdk master
+# WARNING: This command is likely to need human input to resolve merge conflicts
 git rebase --onto tmp/update-ftc-sdk "$(git rev-list --max-parents=0 HEAD)" update-sdk
 git remote rm ftc_app
 git branch -D tmp/update-ftc-sdk
